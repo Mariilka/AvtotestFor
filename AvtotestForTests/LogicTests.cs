@@ -14,7 +14,24 @@ namespace Two.Tests
         [TestMethod()]
         public void CountSignChangesTest()
         {
-            Assert.Fail();
+
+            int[] sequence = { 1, 2, 3, 4, 5 };
+            int expected = 0;
+
+            int result = Logic.CountSignChanges(sequence);
+
+            Assert.AreEqual(expected, result);
+        }
+
+        [TestMethod()]
+        public void CountSignChangesTest1()
+        {
+            int[] sequence = { 1, -1, 2, -2, 3, -3 };
+            int expected = 5;
+
+            int result = Logic.CountSignChanges(sequence);
+
+            Assert.AreEqual(expected, result);
         }
     }
 }
