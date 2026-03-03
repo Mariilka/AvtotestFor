@@ -33,5 +33,14 @@ namespace Two.Tests
 
             Assert.AreEqual(expected, result);
         }
+        public void CountSignChangesTest2()
+        {
+            int[] sequence = { -1, -1, 2, -2, 3, -3 };
+            int expected = 4;
+
+            int result = Logic.CountSignChanges(sequence);
+
+            Assert.AreEqual(expected, result);
+        }
     }
 }
